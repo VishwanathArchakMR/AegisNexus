@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/VishwanathArchakMR/VishwanathArchakMR/main/assets/aegisnexus.svg" width="100%" alt="AegisNexus project banner" />
+
+[Developer portfolio](https://github.com/VishwanathArchakMR) · [Project atlas](https://github.com/VishwanathArchakMR/VishwanathArchakMR/blob/main/PROJECTS.md)
+
+</div>
+
 # AegisNexus 2.0
 
 **Continuous Adversarial Security, Runtime Governance, and Verifiable Recovery Platform for Autonomous AI Agents.**
